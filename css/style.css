@@ -630,7 +630,7 @@ header {
   color: var(--amber);
   flex-shrink: 0;
 }
-.pfi-content h4 { margin-bottom: 4px; }
+.pfi-content h3 { margin-bottom: 4px; }
 .pfi-content p { color: var(--text-secondary); font-size: 0.875rem; }
 
 /* Library Section */
@@ -680,7 +680,7 @@ header {
   color: var(--amber);
   margin-bottom: 20px;
 }
-.feature-item h4 { margin-bottom: 8px; font-size: 1.125rem; }
+.feature-item h3 { margin-bottom: 8px; font-size: 1.125rem; }
 .feature-item p { color: var(--text-secondary); font-size: 0.9375rem; }
 
 /* Hi-Fi Analog Section */
@@ -824,7 +824,7 @@ footer {
   color: var(--text-secondary);
   margin-top: 16px;
 }
-.footer-links h5 {
+.footer-links h2 {
   font-family: var(--font-mono);
   color: var(--amber);
   margin-bottom: 24px;
@@ -856,19 +856,30 @@ footer {
 }
 
 /* Utilities / Animations */
-/* Only hide reveal content when JavaScript is available to reveal it again. */
-.js .reveal {
+/* Content is visible by default. JavaScript only hides elements that are below
+   the first viewport, so the hero paints immediately and no-JS/failed-JS visitors
+   still see the full page. */
+.reveal.reveal-pending {
   opacity: 0;
   transform: translateY(30px);
   transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
 }
-.js .reveal.active {
+.reveal.reveal-pending.active {
   opacity: 1;
   transform: translateY(0);
 }
 
 /* Media Queries */
+@media (max-width: 1200px) {
+  /* The header colorway selector moves into the mobile menu on narrower
+     desktops so the primary links and download button keep their spacing. */
+  .nav-actions .deck-selector { display: none; }
+}
+
 @media (max-width: 1024px) {
+  .nav-links, .nav-actions { display: none; }
+  .hamburger { display: flex; }
+
   .hero-content {
     grid-template-columns: 1fr;
     text-align: center;
@@ -885,9 +896,6 @@ footer {
 }
 
 @media (max-width: 768px) {
-  .nav-links, .nav-actions { display: none; }
-  .hamburger { display: flex; }
-  
   .showcase-grid { grid-template-columns: repeat(2, 1fr); }
   .provider-grid { grid-template-columns: 1fr; }
   .library-grid { grid-template-columns: 1fr; }
@@ -913,7 +921,7 @@ footer {
     scroll-behavior: auto !important;
   }
 
-  .js .reveal {
+  .reveal.reveal-pending {
     opacity: 1;
     transform: none;
   }
@@ -1240,7 +1248,7 @@ footer {
   flex-shrink: 0;
 }
 
-.qr-info h4 {
+.qr-info h3 {
   font-size: 1.1rem;
   margin-bottom: 6px;
   color: var(--text);

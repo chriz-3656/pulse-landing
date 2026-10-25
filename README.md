@@ -25,7 +25,7 @@ Canonical pages live in trailing-slash directories:
 
 The root files `about.html`, `changelog.html`, `privacy.html`, and `terms.html` are intentionally minimal redirect stubs. They carry `noindex`, a canonical link to the clean URL, and a meta-refresh/JS redirect for static hosts that cannot apply server redirects. Do not add content to them.
 
-All internal links use clean URLs and page-relative paths, so the same files work both at the Vercel domain root and under the GitHub Pages `/pulse-landing/` subpath. `404.html` keeps root-absolute links because Vercel serves it at arbitrary paths, and includes a small rewrite for the GitHub Pages mirror.
+All internal links and asset references are root-relative. The canonical Vercel deployment serves the site from the domain root, so `/css/style.css`, `/js/main.js`, and `/assets/...` resolve correctly from every clean URL. This also applies to `404.html`, which Vercel serves at arbitrary paths. The GitHub Pages mirror at `/pulse-landing/` cannot resolve root-relative assets without a custom domain or a subpath-aware build; use the Vercel host for the fully styled canonical site.
 
 ## Redirects and clean URLs
 
@@ -47,7 +47,7 @@ The redirect and clean-URL rules are host-level features, so a plain static serv
 
 1. Deploy this directory as the project root on Vercel (framework preset: Other, no build command).
 2. Keep `cleanUrls` and `trailingSlash` enabled.
-3. For the GitHub Pages mirror, publish the same files and leave the canonical/OG tags pointed at the Vercel host.
+3. The GitHub Pages mirror is optional and subpath-hosted; it needs a custom domain or a subpath-aware build before its root-relative assets and internal links will resolve. Keep canonical/OG tags pointed at the Vercel host.
 4. Before release, confirm the latest GitHub release/APK through the site's dynamic links or the repository's Releases page.
 
 ## JavaScript behavior

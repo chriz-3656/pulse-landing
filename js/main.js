@@ -88,18 +88,30 @@ cleanAddressBarUrl();
 
 document.addEventListener('DOMContentLoaded', () => {
   cleanAddressBarUrl();
-  initThemeSelector();
-  initNavigation();
-  initScrollReveal();
-  initVUMeter();
-  initInteractivePlayer();
-  initTeleprompter();
-  initFAQAccordion();
-  initFooterYear();
-  setupLinks();
+
+  // Reveal content first. If a later enhancement fails, the page must not stay
+  // invisible behind the reveal styles.
+  safeInit('scroll reveal', initScrollReveal);
+  safeInit('theme selector', initThemeSelector);
+  safeInit('navigation', initNavigation);
+  safeInit('VU meter', initVUMeter);
+  safeInit('interactive player', initInteractivePlayer);
+  safeInit('teleprompter', initTeleprompter);
+  safeInit('FAQ accordion', initFAQAccordion);
+  safeInit('footer year', initFooterYear);
+  safeInit('configurable links', setupLinks);
+
   fetchLatestRelease();
   fetchDeveloperInfo();
 });
+
+function safeInit(name, fn) {
+  try {
+    fn();
+  } catch (error) {
+    console.error(`[Pulse] ${name} failed to initialize.`, error);
+  }
+}
 
 /**
  * Fetch developer profile from GitHub
@@ -238,8 +250,8 @@ function initScrollReveal() {
   // Check if user prefers reduced motion
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   
-  if (prefersReducedMotion) {
-    revealElements.forEach(el => el.classList.add('active'));
+  if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+    revealElements.forEach(el => el.classList.remove('reveal-pending'));
     return;
   }
 
@@ -252,12 +264,20 @@ function initScrollReveal() {
     });
   }, {
     root: null,
-    threshold: 0.1,
+    threshold: 0.01,
     rootMargin: "0px 0px -50px 0px"
   });
 
   revealElements.forEach(el => {
-    revealObserver.observe(el);
+    // Leave content already in the first viewport fully visible from first
+    // paint. Only below-fold elements get the hidden start state and animation.
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight && rect.bottom > 0) {
+      el.classList.remove('reveal-pending');
+    } else {
+      el.classList.add('reveal-pending');
+      revealObserver.observe(el);
+    }
   });
 }
 
@@ -397,7 +417,12 @@ function playMechanicalClick() {
  * Deck Finish & Colorway Theme Selector
  */
 function initThemeSelector() {
-  const savedTheme = localStorage.getItem('pulse_deck_theme') || 'amber';
+  let savedTheme = 'amber';
+  try {
+    savedTheme = localStorage.getItem('pulse_deck_theme') || 'amber';
+  } catch (e) {
+    // Storage can be unavailable in private windows or when blocked by policy.
+  }
   applyTheme(savedTheme);
 
   const chips = document.querySelectorAll('.deck-chip');
@@ -406,7 +431,11 @@ function initThemeSelector() {
       const theme = chip.getAttribute('data-theme');
       playMechanicalClick();
       applyTheme(theme);
-      localStorage.setItem('pulse_deck_theme', theme);
+      try {
+        localStorage.setItem('pulse_deck_theme', theme);
+      } catch (e) {
+        // Theme still applies for this page view.
+      }
     });
   });
 
@@ -531,6 +560,7 @@ function initInteractivePlayer() {
       playerWrappers.forEach(w => w.classList.add('is-playing'));
       playButtons.forEach(b => {
         b.classList.add('active');
+        b.setAttribute('aria-pressed', 'true');
         b.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>';
       });
 
@@ -549,6 +579,7 @@ function initInteractivePlayer() {
       playerWrappers.forEach(w => w.classList.remove('is-playing'));
       playButtons.forEach(b => {
         b.classList.remove('active');
+        b.setAttribute('aria-pressed', 'false');
         b.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
       });
       if (progressInterval) clearInterval(progressInterval);

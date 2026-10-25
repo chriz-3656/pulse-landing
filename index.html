@@ -27,7 +27,7 @@
   <meta name="twitter:image:alt" content="Pulse Music — Music beyond silence.">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23FFB300'/><path d='M20 50h15l10-25 15 50 10-25h10' stroke='%23080808' stroke-width='8' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
-  <link rel="apple-touch-icon" href="assets/app_icon-192.png">
+  <link rel="apple-touch-icon" href="/assets/app_icon-192.png">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,9 +35,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 
   <!-- CSS -->
-  <link rel="stylesheet" href="css/style.css">
-
-  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="/css/style.css">
 
   <noscript>
     <style>
@@ -72,10 +70,10 @@
   <!-- Navigation -->
   <header>
     <div class="container nav-container">
-      <a href="./" class="logo-link" aria-label="Pulse Music home">
+      <a href="/" class="logo-link" aria-label="Pulse Music home">
         <picture>
-          <source type="image/webp" srcset="assets/app_icon-64.webp 64w, assets/app_icon-192.webp 192w" sizes="32px">
-          <img src="assets/app_icon-64.png" alt="" class="logo-icon" width="32" height="32" decoding="async" style="border-radius: 20%; object-fit: cover;">
+          <source type="image/webp" srcset="/assets/app_icon-64.webp 64w, /assets/app_icon-192.webp 192w" sizes="32px">
+          <img src="/assets/app_icon-64.png" alt="" class="logo-icon" width="32" height="32" decoding="async" style="border-radius: 20%; object-fit: cover;">
         </picture>
         PULSE
       </a>
@@ -83,8 +81,8 @@
       <nav class="nav-links">
         <a href="#hero">Home</a>
         <a href="#features">Features</a>
-        <a href="about/">About</a>
-        <a href="changelog/">Changelog</a>
+        <a href="/about/">About</a>
+        <a href="/changelog/">Changelog</a>
         <a href="#player">Player</a>
         <a href="#library">Library</a>
         <a href="#faq">FAQ</a>
@@ -134,8 +132,8 @@
     </div>
     <a href="#hero" class="mobile-link">Home</a>
     <a href="#features" class="mobile-link">Features</a>
-    <a href="about/" class="mobile-link">About</a>
-    <a href="changelog/" class="mobile-link">Changelog</a>
+    <a href="/about/" class="mobile-link">About</a>
+    <a href="/changelog/" class="mobile-link">Changelog</a>
     <a href="#player" class="mobile-link">Player</a>
     <a href="#library" class="mobile-link">Library</a>
     <a href="#faq" class="mobile-link">FAQ</a>
@@ -208,9 +206,9 @@
                 <div class="mockup-controls">
                   <svg class="control-btn" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 20L9 12l10-8v16z"/><line x1="5" y1="19" x2="5" y2="5"/></svg>
                   
-                  <div class="control-btn play">
+                  <button type="button" class="control-btn play" aria-label="Play or pause ambient preview" aria-pressed="false">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-                  </div>
+                  </button>
                   
                   <svg class="control-btn" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4l10 8-10 8V4z"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
                 </div>
@@ -234,29 +232,29 @@
         <div class="showcase-grid reveal">
           <div class="showcase-card image-card">
              <picture>
-               <source type="image/webp" srcset="assets/home-360.webp 360w, assets/home-720.webp 720w" sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 300px">
-               <img src="assets/home.png" alt="Pulse Music home screen with trending albums, curated mixes, and a playing track" width="720" height="1640" loading="lazy" decoding="async" style="width:100%; height:100%; object-fit:cover;">
+               <source type="image/webp" srcset="/assets/home-360.webp 360w, /assets/home-720.webp 720w" sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 300px">
+               <img src="/assets/home.png" alt="Pulse Music home screen with trending albums, curated mixes, and a playing track" width="720" height="1640" loading="lazy" decoding="async" style="width:100%; height:100%; object-fit:cover;">
              </picture>
              <span class="showcase-label">HOME</span>
           </div>
           <div class="showcase-card image-card">
              <picture>
-               <source type="image/webp" srcset="assets/search-360.webp 360w, assets/search-720.webp 720w" sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 300px">
-               <img src="assets/search.png" alt="Pulse Music search screen with provider results" width="720" height="1640" loading="lazy" decoding="async" style="width:100%; height:100%; object-fit:cover;">
+               <source type="image/webp" srcset="/assets/search-360.webp 360w, /assets/search-720.webp 720w" sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 300px">
+               <img src="/assets/search.png" alt="Pulse Music search screen with provider results" width="720" height="1640" loading="lazy" decoding="async" style="width:100%; height:100%; object-fit:cover;">
              </picture>
              <span class="showcase-label">SEARCH</span>
           </div>
           <div class="showcase-card image-card" style="border-color: var(--amber); box-shadow: 0 0 24px rgba(255,179,0,0.1);">
              <picture>
-               <source type="image/webp" srcset="assets/nowplaying-360.webp 360w, assets/nowplaying-720.webp 720w" sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 300px">
-               <img src="assets/nowplaying.png" alt="Pulse Music now playing screen with album art, lyrics, and playback controls" width="720" height="1640" loading="lazy" decoding="async" style="width:100%; height:100%; object-fit:cover;">
+               <source type="image/webp" srcset="/assets/nowplaying-360.webp 360w, /assets/nowplaying-720.webp 720w" sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 300px">
+               <img src="/assets/nowplaying.png" alt="Pulse Music now playing screen with album art, lyrics, and playback controls" width="720" height="1640" loading="lazy" decoding="async" style="width:100%; height:100%; object-fit:cover;">
              </picture>
              <span class="showcase-label">NOW PLAYING</span>
           </div>
           <div class="showcase-card image-card">
              <picture>
-               <source type="image/webp" srcset="assets/library-360.webp 360w, assets/library-720.webp 720w" sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 300px">
-               <img src="assets/library.png" alt="Pulse Music library screen with playlists and downloaded music" width="720" height="1640" loading="lazy" decoding="async" style="width:100%; height:100%; object-fit:cover;">
+               <source type="image/webp" srcset="/assets/library-360.webp 360w, /assets/library-720.webp 720w" sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 300px">
+               <img src="/assets/library.png" alt="Pulse Music library screen with playlists and downloaded music" width="720" height="1640" loading="lazy" decoding="async" style="width:100%; height:100%; object-fit:cover;">
              </picture>
              <span class="showcase-label">LIBRARY</span>
           </div>
@@ -332,9 +330,9 @@
             </div>
             <div class="mockup-controls" style="margin-top:24px;">
               <svg class="control-btn" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 20L9 12l10-8v16z"/><line x1="5" y1="19" x2="5" y2="5"/></svg>
-              <div class="control-btn play" style="width:64px; height:64px; box-shadow:0 0 24px rgba(255,179,0,0.3);" title="Click to Play / Pause Ambient Deck">
+              <button type="button" class="control-btn play" style="width:64px; height:64px; box-shadow:0 0 24px rgba(255,179,0,0.3);" title="Click to Play / Pause Ambient Deck" aria-label="Play or pause ambient deck preview" aria-pressed="false">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-              </div>
+              </button>
               <svg class="control-btn" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4l10 8-10 8V4z"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
             </div>
           </div>
@@ -349,21 +347,21 @@
           <div class="player-feature-item">
             <svg class="pfi-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
             <div class="pfi-content">
-              <h4>Background Playback</h4>
+              <h3>Background Playback</h3>
               <p>Keep the music going uninterrupted while you use other apps or lock your device.</p>
             </div>
           </div>
           <div class="player-feature-item">
             <svg class="pfi-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
             <div class="pfi-content">
-              <h4>Queue Management</h4>
+              <h3>Queue Management</h3>
               <p>Easily reorder, remove, or add songs to your current listening session.</p>
             </div>
           </div>
           <div class="player-feature-item">
             <svg class="pfi-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
             <div class="pfi-content">
-              <h4>Shuffle & Repeat</h4>
+              <h3>Shuffle & Repeat</h3>
               <p>Control the flow of your music with standard playback controls and intelligent autoplay.</p>
             </div>
           </div>
@@ -438,57 +436,57 @@
         <div class="features-grid reveal">
           <div class="feature-item">
             <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
-            <h4>Pulse JAM (Live Sync)</h4>
+            <h3>Pulse JAM (Live Sync)</h3>
             <p>Create and join real-time music rooms. Everyone listens to the exact same track perfectly synced together.</p>
           </div>
           <div class="feature-item">
             <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-            <h4>Time-Synced Lyrics</h4>
+            <h3>Time-Synced Lyrics</h3>
             <p>Beautiful Neumorphic animated lyrics injected into the player UI, automatically syncing and scrolling with the track.</p>
           </div>
           <div class="feature-item">
             <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
-            <h4>NewPipe Extractor</h4>
+            <h3>NewPipe Extractor</h3>
             <p>Powered by the stable NewPipe engine for resilient, ad-free background playback directly from YouTube Music.</p>
           </div>
           <div class="feature-item">
             <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-            <h4>Dynamic Feed</h4>
+            <h3>Dynamic Feed</h3>
             <p>Infinite generated Home screen with randomized Quick Picks, Trending Tracks, and curated Moods & Genres.</p>
           </div>
           <div class="feature-item">
             <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
-            <h4>Media controls</h4>
+            <h3>Media controls</h3>
             <p>Control playback via Android media controls and notifications.</p>
           </div>
           <div class="feature-item">
             <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
-            <h4>Offline downloads</h4>
+            <h3>Offline downloads</h3>
             <p>Keep supported music available locally for offline listening.</p>
           </div>
           <div class="feature-item">
             <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-            <h4>Autoplay</h4>
+            <h3>Autoplay</h3>
             <p>Continue listening to similar tracks when the queue ends.</p>
           </div>
           <div class="feature-item">
             <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/></svg>
-            <h4>Playlists</h4>
+            <h3>Playlists</h3>
             <p>Organize your personal library with custom created playlists.</p>
           </div>
           <div class="feature-item">
             <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20v-6M6 20V10M18 20V4"/></svg>
-            <h4>Audio controls</h4>
+            <h3>Audio controls</h3>
             <p>Shuffle, repeat, seeking, crossfade, and essential playback controls.</p>
           </div>
           <div class="feature-item">
             <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path><polyline points="21 3 21 8 16 8"></polyline></svg>
-            <h4>Seamless Updates</h4>
+            <h3>Seamless Updates</h3>
             <p>In-app auto updater seamlessly fetches and installs the latest releases from GitHub.</p>
           </div>
           <div class="feature-item">
             <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-            <h4>Dynamic Engine</h4>
+            <h3>Dynamic Engine</h3>
             <p>Built with Jetpack Compose & Media3 for a resilient and robust architecture.</p>
           </div>
         </div>
@@ -717,10 +715,10 @@
 
         <!-- Instant QR Code for Mobile Install -->
         <div class="qr-card">
-          <img src="assets/qr_download.svg" alt="QR code linking to the latest Pulse Music release on GitHub" class="qr-code-img" width="110" height="110" loading="lazy" decoding="async">
+          <img src="/assets/qr_download.svg" alt="QR code linking to the latest Pulse Music release on GitHub" class="qr-code-img" width="110" height="110" loading="lazy" decoding="async">
           <div class="qr-info">
             <span class="qr-badge">POINT PHONE CAMERA</span>
-            <h4>Instant Mobile Install</h4>
+            <h3>Instant Mobile Install</h3>
             <p>Scan with your Android phone to download the latest <strong>Pulse Music APK</strong> directly from GitHub Releases.</p>
           </div>
         </div>
@@ -733,35 +731,35 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="./" class="logo-link" aria-label="Pulse Music home">
+          <a href="/" class="logo-link" aria-label="Pulse Music home">
             <picture>
-              <source type="image/webp" srcset="assets/app_icon-64.webp 64w, assets/app_icon-192.webp 192w" sizes="32px">
-              <img src="assets/app_icon-64.png" alt="" class="logo-icon" width="32" height="32" decoding="async" style="border-radius: 20%; object-fit: cover;">
+              <source type="image/webp" srcset="/assets/app_icon-64.webp 64w, /assets/app_icon-192.webp 192w" sizes="32px">
+              <img src="/assets/app_icon-64.png" alt="" class="logo-icon" width="32" height="32" decoding="async" style="border-radius: 20%; object-fit: cover;">
             </picture>
             PULSE
           </a>
           <p>Music beyond silence.</p>
         </div>
         <div class="footer-links">
-          <h5>NAVIGATION</h5>
+          <h2>NAVIGATION</h2>
           <ul>
             <li><a href="#hero">Home</a></li>
             <li><a href="#features">Features</a></li>
-            <li><a href="about/">About</a></li>
+            <li><a href="/about/">About</a></li>
             <li><a href="#player">Player</a></li>
             <li><a href="#library">Library</a></li>
             <li><a href="#faq">FAQ</a></li>
-            <li><a href="changelog/">Changelog</a></li>
+            <li><a href="/changelog/">Changelog</a></li>
             <li><a href="#download">Download</a></li>
           </ul>
         </div>
         <div class="footer-links">
-          <h5>LINKS</h5>
+          <h2>LINKS</h2>
           <ul>
             <li><a href="https://github.com/chriz-3656/Pulse-Music" id="footer-github-link">GitHub</a></li>
-            <li><a href="privacy/">Privacy Policy</a></li>
-            <li><a href="terms/">Terms of Service</a></li>
-            <li><a href="LICENSE.txt">GPL-3.0 License</a></li>
+            <li><a href="/privacy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms of Service</a></li>
+            <li><a href="/LICENSE.txt">GPL-3.0 License</a></li>
           </ul>
         </div>
       </div>
@@ -781,6 +779,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="/js/main.js"></script>
 </body>
 </html>

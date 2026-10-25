@@ -29,12 +29,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="/css/style.css">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23FFB300'/><path d='M20 50h15l10-25 15 50 10-25h10' stroke='%23080808' stroke-width='8' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
-  <link rel="apple-touch-icon" href="../assets/app_icon-192.png">
-
-  <script>document.documentElement.classList.add('js');</script>
+  <link rel="apple-touch-icon" href="/assets/app_icon-192.png">
 
   <script type="application/ld+json">
   {
@@ -230,7 +228,7 @@
       padding: 4px 8px;
       border-radius: 4px;
     }
-    .deck-card h4 {
+    .deck-card h3 {
       font-size: 1.25rem;
       margin-bottom: 12px;
       color: var(--text);
@@ -351,22 +349,22 @@
   <!-- Navigation -->
   <header>
     <div class="container nav-container">
-      <a href="../" class="logo-link" aria-label="Pulse Music home">
+      <a href="/" class="logo-link" aria-label="Pulse Music home">
         <picture>
-          <source type="image/webp" srcset="../assets/app_icon-64.webp 64w, ../assets/app_icon-192.webp 192w" sizes="32px">
-          <img src="../assets/app_icon-64.png" alt="" class="logo-icon" width="32" height="32" decoding="async" style="border-radius: 20%; object-fit: cover;">
+          <source type="image/webp" srcset="/assets/app_icon-64.webp 64w, /assets/app_icon-192.webp 192w" sizes="32px">
+          <img src="/assets/app_icon-64.png" alt="" class="logo-icon" width="32" height="32" decoding="async" style="border-radius: 20%; object-fit: cover;">
         </picture>
         PULSE
       </a>
       
       <nav class="nav-links">
-        <a href="../">Home</a>
-        <a href="../#features">Features</a>
-        <a href="../about/" aria-current="page" style="color: var(--amber); font-weight: 600;">About</a>
-        <a href="../changelog/">Changelog</a>
-        <a href="../#player">Player</a>
-        <a href="../#library">Library</a>
-        <a href="../#download">Download</a>
+        <a href="/">Home</a>
+        <a href="/#features">Features</a>
+        <a href="/about/" aria-current="page" style="color: var(--amber); font-weight: 600;">About</a>
+        <a href="/changelog/">Changelog</a>
+        <a href="/#player">Player</a>
+        <a href="/#library">Library</a>
+        <a href="/#download">Download</a>
       </nav>
       
       <div class="nav-actions">
@@ -385,7 +383,7 @@
           </button>
         </div>
         <a href="https://github.com/chriz-3656/Pulse-Music" class="btn btn-secondary" id="nav-github-btn">GitHub</a>
-        <a href="../#download" class="btn btn-primary btn-download">Download</a>
+        <a href="/#download" class="btn btn-primary btn-download">Download</a>
       </div>
       
       <button class="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
@@ -411,12 +409,12 @@
         </button>
       </div>
     </div>
-    <a href="../" class="mobile-link">Home</a>
-    <a href="../#features" class="mobile-link">Features</a>
-    <a href="../about/" class="mobile-link" aria-current="page" style="color: var(--amber); font-weight: 700;">About</a>
-    <a href="../changelog/" class="mobile-link">Changelog</a>
-    <a href="../#player" class="mobile-link">Player</a>
-    <a href="../#library" class="mobile-link">Library</a>
+    <a href="/" class="mobile-link">Home</a>
+    <a href="/#features" class="mobile-link">Features</a>
+    <a href="/about/" class="mobile-link" aria-current="page" style="color: var(--amber); font-weight: 700;">About</a>
+    <a href="/changelog/" class="mobile-link">Changelog</a>
+    <a href="/#player" class="mobile-link">Player</a>
+    <a href="/#library" class="mobile-link">Library</a>
     <a href="https://github.com/chriz-3656/Pulse-Music" class="mobile-link btn btn-secondary" id="mobile-github-btn">GitHub</a>
   </nav>
 
@@ -510,7 +508,7 @@
             </div>
             <span class="deck-code">MOD-01</span>
           </div>
-          <h4>Multi-Source Stream Router</h4>
+          <h3>Multi-Source Stream Router</h3>
           <p>
             Aggregates global music catalogs across YouTube Music (via native ytm-kt), JioSaavn (320 kbps high-definition audio), and SoundCloud into a unified crate. Seed-provider affinity ensures that continuous radio sessions stick to your preferred provider with instant failover.
           </p>
@@ -530,7 +528,7 @@
             </div>
             <span class="deck-code">MOD-02</span>
           </div>
-          <h4>Pure Offline Engine & Queue</h4>
+          <h3>Pure Offline Engine & Queue</h3>
           <p>
             A hardware-style toggle turns off online search and streaming requests for local, cached playback. The instant live download queue populates entire albums and playlists with real-time byte-streaming progress indicators and per-task cancellation. Update checks and remote configuration are separate network operations, disclosed in the privacy policy.
           </p>
@@ -550,7 +548,7 @@
             </div>
             <span class="deck-code">MOD-03</span>
           </div>
-          <h4>Pulse JAM Sync Rooms</h4>
+          <h3>Pulse JAM Sync Rooms</h3>
           <p>
             Real-time multi-listener room broadcasting powered by Firebase Realtime Database. Active timestamp drift auto-correction (&lt;150ms buffer sync) ensures host and guests listen in frame-accurate unison, accompanied by democratic 50% consensus vote-skipping.
           </p>
@@ -570,7 +568,7 @@
             </div>
             <span class="deck-code">MOD-04</span>
           </div>
-          <h4>Audiophile Media3 Playback</h4>
+          <h3>Audiophile Media3 Playback</h3>
           <p>
             Engineered on AndroidX Media3 ExoPlayer with dedicated foreground MediaSessionService lifecycles. CPU WakeLocks and WifiLocks guarantee that playback never stalls or skips during deep sleep, phone locks, or intensive multitasking.
           </p>
@@ -590,7 +588,7 @@
             </div>
             <span class="deck-code">MOD-05</span>
           </div>
-          <h4>Time-Synced Teleprompter</h4>
+          <h3>Time-Synced Teleprompter</h3>
           <p>
             Full-screen animated lyrics scroller that syncs line-by-line with acoustic timestamps. Warm glowing active lyric badges, fluid kinetic auto-scrolling, and instant distraction-free teleprompter viewing for stage or casual sing-alongs.
           </p>
@@ -610,7 +608,7 @@
             </div>
             <span class="deck-code">MOD-06</span>
           </div>
-          <h4>Local Sovereignty & No Analytics</h4>
+          <h3>Local Sovereignty & No Analytics</h3>
           <p>
             No account or user profile is required for core playback, and the app ships no advertising or analytics SDKs. Listening sessions, curated crates, and cached files live in a local Room SQLite database. Pulse JAM room state is stored in Firebase only while the room exists; see the privacy policy for details.
           </p>
@@ -697,7 +695,7 @@
 
       <div class="developer-card">
         <div class="dev-avatar-wrapper">
-          <img id="dev-avatar" class="dev-avatar" src="../assets/app_icon-192.png" alt="Developer avatar for chriz-3656" width="150" height="150" loading="lazy" decoding="async">
+          <img id="dev-avatar" class="dev-avatar" src="/assets/app_icon-192.png" alt="Developer avatar for chriz-3656" width="150" height="150" loading="lazy" decoding="async">
         </div>
         <div class="dev-info">
           <h3 id="dev-name">chriz-3656</h3>
@@ -721,8 +719,8 @@
         <h3>Experience Music How It Was Meant To Be</h3>
         <p>Download Pulse Music v2.7.1 today. No subscription, no advertisements, no analytics SDKs—just pure audiophile sound under your control.</p>
         <div class="about-cta-btns">
-          <a href="../#download" class="btn btn-primary btn-download">DOWNLOAD FOR ANDROID</a>
-          <a href="../changelog/" class="btn btn-secondary">VIEW CHANGELOG</a>
+          <a href="/#download" class="btn btn-primary btn-download">DOWNLOAD FOR ANDROID</a>
+          <a href="/changelog/" class="btn btn-secondary">VIEW CHANGELOG</a>
           <a href="https://github.com/chriz-3656/Pulse-Music" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="bottom-github-btn">GITHUB REPO</a>
         </div>
       </div>
@@ -735,34 +733,34 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="../" class="logo-link" aria-label="Pulse Music home">
+          <a href="/" class="logo-link" aria-label="Pulse Music home">
             <picture>
-              <source type="image/webp" srcset="../assets/app_icon-64.webp 64w, ../assets/app_icon-192.webp 192w" sizes="32px">
-              <img src="../assets/app_icon-64.png" alt="" class="logo-icon" width="32" height="32" decoding="async" style="border-radius: 20%; object-fit: cover;">
+              <source type="image/webp" srcset="/assets/app_icon-64.webp 64w, /assets/app_icon-192.webp 192w" sizes="32px">
+              <img src="/assets/app_icon-64.png" alt="" class="logo-icon" width="32" height="32" decoding="async" style="border-radius: 20%; object-fit: cover;">
             </picture>
             PULSE
           </a>
           <p>Music beyond silence.</p>
         </div>
         <div class="footer-links">
-          <h5>NAVIGATION</h5>
+          <h2>NAVIGATION</h2>
           <ul>
-            <li><a href="../">Home</a></li>
-            <li><a href="../#features">Features</a></li>
-            <li><a href="../about/">About</a></li>
-            <li><a href="../changelog/">Changelog</a></li>
-            <li><a href="../#player">Player</a></li>
-            <li><a href="../#library">Library</a></li>
-            <li><a href="../#download">Download</a></li>
+            <li><a href="/">Home</a></li>
+            <li><a href="/#features">Features</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/changelog/">Changelog</a></li>
+            <li><a href="/#player">Player</a></li>
+            <li><a href="/#library">Library</a></li>
+            <li><a href="/#download">Download</a></li>
           </ul>
         </div>
         <div class="footer-links">
-          <h5>LINKS</h5>
+          <h2>LINKS</h2>
           <ul>
             <li><a href="https://github.com/chriz-3656/Pulse-Music" id="footer-github-link">GitHub</a></li>
-            <li><a href="../privacy/">Privacy Policy</a></li>
-            <li><a href="../terms/">Terms of Service</a></li>
-            <li><a href="../LICENSE.txt">GPL-3.0 License</a></li>
+            <li><a href="/privacy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms of Service</a></li>
+            <li><a href="/LICENSE.txt">GPL-3.0 License</a></li>
           </ul>
         </div>
       </div>
@@ -782,6 +780,6 @@
     </div>
   </footer>
 
-  <script src="../js/main.js"></script>
+  <script src="/js/main.js"></script>
 </body>
 </html>
