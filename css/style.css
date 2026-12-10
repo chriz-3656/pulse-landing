@@ -854,6 +854,12 @@ footer {
   font-size: 0.75rem;
   text-align: right;
 }
+.footer-donate img {
+  transition: transform var(--transition-fast);
+}
+.footer-donate img:hover {
+  transform: translateY(-2px);
+}
 
 /* Utilities / Animations */
 /* Content is visible by default. JavaScript only hides elements that are below
