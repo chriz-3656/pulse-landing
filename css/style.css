@@ -1323,3 +1323,26 @@ body {
   color: var(--lcd-cyan) !important;
   text-shadow: 0 0 5px var(--lcd-cyan) !important;
 }
+
+/* Advertisement slot */
+.ad-section {
+  padding: 32px 0 8px;
+  text-align: center;
+}
+
+.ad-label {
+  display: block;
+  font-size: 0.625rem;
+  letter-spacing: 0.2em;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.ad-slot {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 100px;
+  overflow: hidden;
+}
